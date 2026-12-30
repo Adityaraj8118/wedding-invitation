@@ -35,6 +35,8 @@ To greet a guest by name, add `?to=` to the link:
 | `assets/sarthiitech.png` | Company logo in the footer |
 | `assets/share.jpg` | Preview image shown in WhatsApp |
 
+After changing a file in `css/` or `js/`, raise the `?v=` number for it in `index.html`, so phones load the new copy instead of a saved one.
+
 ## Run locally
 
     python3 -m http.server 8000
