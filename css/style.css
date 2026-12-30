@@ -104,6 +104,7 @@ footer img{width:100%;height:min(120vw,86svh);object-fit:cover;object-position:6
 
 .credit .company{grid-column:1/-1;justify-self:center;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;color:#c6c9cf;font-size:13px;letter-spacing:.02em;text-decoration:none}
 footer .company img{width:18px;height:20px;object-fit:contain}
+#views{grid-column:1/-1;color:#c6c9cf;font-variant-numeric:tabular-nums}
 
 /* Terms */
 dialog{width:min(560px,calc(100vw - 32px));max-height:86svh;overflow:auto;padding:30px 26px;border:2px solid var(--gold);border-radius:4px;background:var(--maroon);color:var(--ivory)}

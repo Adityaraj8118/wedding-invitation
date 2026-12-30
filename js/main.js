@@ -191,6 +191,23 @@
     $("#rsvp").hidden = false;
   }
 
+  /* ---------- Visit counter: one count per visit, a refresh is not counted ---------- */
+  if (INVITE.counter && location.hostname.endsWith(".github.io")) {
+    let seen = false;
+    try {
+      seen = sessionStorage.getItem("counted") === "yes";
+      sessionStorage.setItem("counted", "yes");
+    } catch { /* storage blocked: count the visit */ }
+    fetch(`https://abacus.jasoncameron.dev/${seen ? "get" : "hit"}/${INVITE.counter}`)
+      .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))
+      .then(({ value }) => {
+        if (!Number.isFinite(value)) return;
+        $("#views").textContent = `Opened ${value.toLocaleString("en-IN")} ${value === 1 ? "time" : "times"}`;
+        $("#views").hidden = false;
+      })
+      .catch(() => {}); // counter unavailable: the line stays hidden
+  }
+
   /* ---------- Terms and conditions ---------- */
   const terms = $("#terms");
   $("#terms-open").addEventListener("click", () => terms.showModal());

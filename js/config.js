@@ -54,6 +54,10 @@ const INVITE = {
   rsvpWhatsApp: "916204328400",
   rsvpDisplay: "+91\u00a062043\u00a028400",
 
+  // Visit counter shown at the bottom of the page. Change the last word to start again from zero.
+  // It counts only on the live github.io site. Set to "" to remove it.
+  counter: "anisha-ritik-wedding-2027/visits",
+
   // Background music file, e.g. "assets/music.mp3". Plays after the guest opens the invitation.
   music: ""
 };

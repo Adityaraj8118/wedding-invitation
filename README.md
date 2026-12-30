@@ -12,6 +12,7 @@ Live: https://adityaraj8118.github.io/wedding-invitation/
 - Two threads, one for each person, that tie into a knot at the wedding
 - WhatsApp reply button
 - Personal greeting for each guest
+- Visit counter
 - Works on phones, tablets and laptops
 
 ## Edit the details
