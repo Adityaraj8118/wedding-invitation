@@ -87,7 +87,7 @@ h1 small{display:block;font:400 22px/1.4 Mukta,sans-serif;color:var(--gold)}
 
 /* Footer */
 footer{position:relative;background:#0d0507;text-align:center}
-footer img{width:100%;height:min(120vw,86svh);object-fit:cover;object-position:60% 30%}
+footer img{width:100%;height:min(120vw,86svh);object-fit:cover;object-position:50% 0}
 .bye{padding:36px 24px 44px}
 .bye h2{font-size:clamp(44px,12vw,68px);color:var(--gold);margin-bottom:10px}
 .bye .btn{margin:28px 0 10px}
