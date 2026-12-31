@@ -83,7 +83,8 @@ h1 small{display:block;font:400 22px/1.4 Mukta,sans-serif;color:var(--gold)}
 #wedding .motif{position:static;order:1;width:210px;height:210px;margin:44px 0 0;align-self:center}
 #engagement{--field:var(--rani)}#mehndi{--field:var(--mehndi)}#wedding{--field:var(--sindoor)}
 #haldi{--field:#f5b81f;--ink:#3d0615;--accent:#7a0c1f}
-#haldi .btn.line{color:#3d0615;box-shadow:inset 0 0 0 1.5px #3d0615}
+#haldi .btn{background:#7a0c1f;color:var(--ivory)}
+#haldi .btn.line{background:none;color:#3d0615;box-shadow:inset 0 0 0 1.5px #3d0615}
 
 /* Footer */
 footer{position:relative;background:#0d0507;text-align:center}
@@ -143,6 +144,7 @@ dialog li{margin-bottom:9px;padding-left:4px}
   .maker{grid-column:auto;order:0}
 }
 @media(hover:hover){
+  #haldi .btn:not(.line):hover{background:#3d0615}
   .btn:hover,button:hover{background:#ffd483}
   .btn.line:hover{background:var(--ivory);color:#3d0615}
   #haldi .btn.line:hover{background:#3d0615;color:var(--ivory)}

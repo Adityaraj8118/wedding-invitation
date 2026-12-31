@@ -59,14 +59,14 @@
     return `<li><b>${date.d} ${date.month.slice(0, 3)}</b><span>${esc(e.title)}</span><span>${e.start ? clock(e.start) : ""}</span></li>`;
   }).join("");
 
-  /* ---------- Countdown to the wedding day, India time ---------- */
+  /* ---------- Countdown to the wedding, India time ---------- */
   const wedding = INVITE.events.find((e) => e.id === "wedding");
-  const target = Date.parse(`${wedding.date}T00:00:00+05:30`);
+  const target = Date.parse(`${wedding.date}T${wedding.start || "00:00"}:00+05:30`);
   const count = $("#count");
   const tick = () => {
     const left = target - Date.now();
     if (left <= 0) {
-      count.innerHTML = `<p>${left > -864e5 ? "Today is the day" : "Happily married"}</p>`;
+      count.innerHTML = `<p>${left > -5 * 36e5 ? "Today is the day" : "Happily married"}</p>`;
       return;
     }
     const s = Math.floor(left / 1000);
